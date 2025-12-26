@@ -1,0 +1,13 @@
+{
+  "lastSequence": 3,
+  "entries": [
+    {
+      "branch": "initial-setup",
+      "adrs": [
+        "001-use-pure-rust-motion-estimation.md",
+        "002-two-pass-stabilization-architecture.md",
+        "003-ffmpeg-via-ffmpeg-next.md"
+      ]
+    }
+  ]
+}
